@@ -1,0 +1,19 @@
+/* Header fixo no topo da página */
+.header-fixo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+}
+
+/* Espaço para o conteúdo não ficar atrás do header */
+body {
+  padding-top: 56px;
+}
+
+/* Altura e corte das imagens do carrossel */
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+}
